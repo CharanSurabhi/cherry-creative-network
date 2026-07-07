@@ -47,17 +47,17 @@ export default function HeroStats() {
     <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
 
       <StatCard
-        value="250+"
+        value="28+"
         title="Projects Completed"
       />
 
       <StatCard
-        value="120+"
+        value="23+"
         title="Happy Clients"
       />
 
       <StatCard
-        value="5+"
+        value="1+"
         title="Years Experience"
       />
 

@@ -44,11 +44,11 @@ const services = [
 
 const stats = [
   {
-    number: "23+",
+    number: "28+",
     title: "Projects",
   },
   {
-    number: "28+",
+    number: "23+",
     title: "Happy Clients",
   },
   {
