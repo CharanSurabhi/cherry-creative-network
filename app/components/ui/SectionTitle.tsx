@@ -3,6 +3,7 @@ import clsx from "clsx";
 interface SectionTitleProps {
   title: string;
   subtitle?: string;
+  description?: string;
   center?: boolean;
   className?: string;
 }
@@ -10,6 +11,7 @@ interface SectionTitleProps {
 export default function SectionTitle({
   title,
   subtitle,
+  description,
   center = false,
   className,
 }: SectionTitleProps) {
@@ -27,9 +29,15 @@ export default function SectionTitle({
         </p>
       )}
 
-      <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-tight">
+      <h2 className="text-4xl font-black leading-tight text-white md:text-5xl lg:text-6xl">
         {title}
       </h2>
+
+      {description && (
+        <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-400">
+          {description}
+        </p>
+      )}
     </div>
   );
 }

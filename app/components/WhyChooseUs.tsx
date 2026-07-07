@@ -41,18 +41,19 @@ const features = [
 export default function WhyChooseUs() {
   return (
     <section
-      className="py-28 bg-[#080808] text-white"
       id="why"
+      className="bg-[#080808] py-28 text-white"
     >
       <Container>
 
         <SectionTitle
+          center
           subtitle="Why Choose Us"
           title="Why Businesses Choose Cherry"
           description="We combine creativity, technology and strategy to deliver results that make brands unforgettable."
         />
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+        <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
 
           {features.map((feature, index) => {
             const Icon = feature.icon;
@@ -64,29 +65,25 @@ export default function WhyChooseUs() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{
-                  duration: .5,
-                  delay: index * .1,
+                  duration: 0.5,
+                  delay: index * 0.1,
                 }}
-                className="bg-[#111111] border border-white/5 rounded-3xl p-8 hover:border-red-600 hover:-translate-y-2 transition-all duration-300 group"
+                className="group rounded-3xl border border-white/5 bg-[#111111] p-8 transition-all duration-300 hover:-translate-y-2 hover:border-red-600"
               >
-
-                <div className="w-16 h-16 rounded-2xl bg-red-600/10 flex items-center justify-center group-hover:bg-red-600 transition">
-
+                <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-red-600/10 transition group-hover:bg-red-600">
                   <Icon
                     size={30}
-                    className="text-red-500 group-hover:text-white"
+                    className="text-red-500 transition group-hover:text-white"
                   />
-
                 </div>
 
-                <h3 className="text-2xl font-bold mt-8">
+                <h3 className="mt-8 text-2xl font-bold">
                   {feature.title}
                 </h3>
 
-                <p className="text-gray-400 mt-4 leading-7">
+                <p className="mt-4 leading-7 text-gray-400">
                   {feature.description}
                 </p>
-
               </motion.div>
             );
           })}
