@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+/* ------------------------------
+   GLOBAL SETTINGS
+------------------------------ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050505;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+/* ------------------------------
+   TEXT SELECTION
+------------------------------ */
+
+::selection {
+  background: #d90429;
+  color: white;
+}
+
+/* ------------------------------
+   PREMIUM SCROLLBAR
+------------------------------ */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#d90429, #ef4444);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(#ef4444, #ff1744);
+}
+
+/* ------------------------------
+   CHERRY GLOW
+------------------------------ */
+
+.cherry-glow {
+  box-shadow: 0 0 40px rgba(217, 4, 41, 0.45);
+}
+
+/* ------------------------------
+   PREMIUM TRANSITIONS
+------------------------------ */
+
+* {
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+/* ------------------------------
+   IMAGE IMPROVEMENT
+------------------------------ */
+
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* ------------------------------
+   INPUTS
+------------------------------ */
+
+input,
+textarea {
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+}
+
+/* ------------------------------
+   BUTTONS
+------------------------------ */
+
+button {
+  cursor: pointer;
+}
+
+/* ------------------------------
+   REMOVE BLUE TAP HIGHLIGHT
+------------------------------ */
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
